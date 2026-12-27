@@ -1,50 +1,64 @@
-<h2 align="left">Olá! Sou Alex </h2>
+<p align="center">
+  <img src="./assets/banner.png" alt="Personagem de capuz em traço preto e branco, com fragmentos ao vento" width="100%">
+</p>
 
-###
+<p align="center">
+  <img src="./assets/gerado/stars.svg" alt="Stars">&nbsp;&nbsp;
+  <img src="./assets/gerado/forks.svg" alt="Forks">&nbsp;&nbsp;
+  <img src="./assets/gerado/seguidores.svg" alt="Seguidores">
+</p>
 
-<h4 align="left">Desenvolvedor em formação | Front-end | Back-end | Segurança da Informação</h4>
+<br>
 
-###
+<h2 align="center">Sobre mim</h2>
 
-<h5 align="left">
-Estudante de tecnologia com foco em desenvolvimento de sistemas e interesse em segurança da informação.
-Buscando minha primeira oportunidade como desenvolvedor, com conhecimentos em front-end e back-end.
+<img align="left" src="./assets/icones.png" alt="Google, Claude, Google Analytics, Search Console e Google Ads" width="33%">
 
-Tenho experiência com lógica de programação, criação de interfaces web e fundamentos de backend,
-além de uma base em cibersegurança que agrega boas práticas no desenvolvimento.
+<h3>Opa! Eu sou o Alex</h3>
 
-<br><br>
+<p align="justify">
+Trabalho com SEO e e-commerce, com base em Análise e Desenvolvimento de Sistemas e em Marketing Digital. De dia, tento convencer o Google de que a minha página merece o topo. De noite, escrevo scripts em Python e JavaScript para nunca mais montar o mesmo relatório duas vezes. Entre um e outro, estudo como fazer uma marca ser citada pelas IAs e automatizo tudo que me pedirem para fazer mais de uma vez.
+</p>
 
-Brasil · Análise e Desenvolvimento de Sistemas
-</h5>
+<br clear="both">
 
-###
+<hr>
 
-<h3 align="left">Tecnologias e Ferramentas</h3>
+<img align="right" src="./assets/chama.png" alt="Chama" width="22%">
 
-###
+<h3>Principais projetos (feitos para fugir do trabalho manual)</h3>
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=html" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=css" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=linux" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=docker" height="40" alt="docker logo"  />
-</div>
+<p align="justify">
+<img align="center" src="./assets/botoes/report-generator.svg" alt="Report Generator">&nbsp; Dashboard e relatórios analíticos, porque planilha copiada à mão também conta como sofrimento. <em>(código privado)</em>
+</p>
 
+<p align="justify">
+<a href="https://github.com/alexcoee/Aluguel-de-Power-Bank"><img align="center" src="./assets/botoes/power-bank.svg" alt="Aluguel de Power Bank"></a>&nbsp; Aluguel de power bank, para quem vive perigosamente com 3% de bateria.
+</p>
 
-###
+<br clear="both">
+
+<h2 align="center">Contato</h2>
+
+<br>
+
+<p align="center">
+  <a href="https://github.com/alexcoee"><img src="./assets/botoes/github.svg" alt="GitHub"></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/alexcoejunior/"><img src="./assets/botoes/linkedin.svg" alt="LinkedIn"></a>
+</p>
+
+> SEO é plantar hoje, regar por meses e torcer para o algoritmo não mudar o clima.
+
+<br>
+
+> Todo script meu começa com "é só uma coisinha rápida". Três horas depois, a tarefa de cinco minutos está automatizada e eu sigo convencido de que valeu a pena.
+
+<br>
+
+<h2 align="center">Contribuições</h2>
+
+<br>
+
+<p align="center">
+  <img src="./assets/gerado/contribuicoes.svg" alt="Gráfico de contribuições dos últimos 12 meses" width="100%">
+</p>
